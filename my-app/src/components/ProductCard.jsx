@@ -13,9 +13,9 @@ export const ProductCard = () => {
 
   const fetchData = async()=>{
     const allData = await fetch("https://fakestoreapi.com/products")
-    console.log("all data", allData)
+    // console.log("all data", allData)
     const resData = await allData.json()
-    console.log("res Data",resData);
+    // console.log("res Data",resData);
     
     setListOfproduct(resData)
     setFilterProduct(resData)

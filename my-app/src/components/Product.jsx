@@ -1,5 +1,5 @@
 const Product = ({product})=>{
-  console.log(product)
+  // console.log(product)
   const {price,image,title,rating,id} = product;
   return (
     <div className = "product">
