@@ -1,4 +1,7 @@
 import {useState , useEffect} from "react";
+import {Link} from "react-router-dom"
+
+
 const Navbar = () => {
 const [btn,setBtn] = useState("Light")
 
@@ -16,10 +19,10 @@ console.log("Navbar render")
     <div className="navbar">
       <h1>LOGO</h1>
       <ul className="menu-items">
-        <li  ><a href="/men">Men</a></li>
-        <li>Women</li>
-        <li>Kids</li>
-        <li>Cart</li>
+        <li><Link to="/men">MEN</Link></li>
+        <li><Link to = "/women">WOMEN</Link></li>
+        <li><Link to = "/kids">KIDS</Link></li>
+        <li><Link to = "/cart">CART</Link></li>
         <button onClick={()=>{
           btn=="Light"? setBtn("Dark"):setBtn("Light")
         }}>{btn}</button>
