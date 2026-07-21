@@ -4,7 +4,7 @@ const Product = ({product})=>{
   return (
     <div className = "product">
       <img  className = "product_img" src={image}  />
-      <h1>{title}</h1>
+    
       <p>{rating.rate} rating</p>
       <p>{price} price</p>
       

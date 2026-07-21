@@ -7,6 +7,7 @@ import Cart from "../components/Cart"
 import Error from "../components/Error"
 import { Product } from "../components/Product"
 import { ProductCard } from "../components/ProductCard"
+import { ProductDetails } from "../components/ProductDetails"
 export const appRouter = createBrowserRouter([
   {
     path: "/",
@@ -14,7 +15,7 @@ export const appRouter = createBrowserRouter([
     children: [
       {
         path: "/",
-        element: <ProductCard/>,
+        element: <ProductCard />,
       },
       {
         path: "/kids",
@@ -28,17 +29,19 @@ export const appRouter = createBrowserRouter([
         path: "/women",
         element: <Women />
       }
-      ,{
-        path:"/cart",
-        element:<Cart/>
-      }
+      , {
+        path: "/cart",
+        element: <Cart />
+      },
+      {
+        path: "/product/:productId",
+        element: <ProductDetails />
+      },
     ],
     errorElement: <Error />
   },
-  {
-    path: "/kids",
-    element: <Kids />
-  }
+
+
 ])
 
 

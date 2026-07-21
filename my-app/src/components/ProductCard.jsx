@@ -1,5 +1,6 @@
 import { useState , useEffect } from "react";
 import { Product } from "./Product";
+import {Link} from "react-router-dom"
 // import { productList } from "../utils/constant";
 import {Sceleton} from "./Sceleton";
 export const ProductCard = () => {
@@ -9,6 +10,7 @@ export const ProductCard = () => {
   const [searchInput,setSearchInput] = useState("")
   useEffect(()=>{
     fetchData()
+   
   },[])
 
   const fetchData = async()=>{
@@ -49,7 +51,7 @@ export const ProductCard = () => {
 
           filterProduct.map((product, index) => {
             return (
-              <Product key={product.id} product={product} />
+             <Link key={product.id} to={`/product/${product.id}`}> <Product  product={product} /></Link>
             )
 
           })
