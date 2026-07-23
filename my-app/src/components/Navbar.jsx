@@ -11,7 +11,7 @@ const Navbar = () => {
 
   // [button]  jab jab button name change hoga tab use effect call hoga
   useEffect(() => {
-    console.log("useEffect called")
+    // console.log("useEffect called")
   }, [])
 
   console.log("Navbar render")
