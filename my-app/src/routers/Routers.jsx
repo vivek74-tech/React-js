@@ -3,6 +3,7 @@ import { App } from "../App"
 import Kids from "../components/Kids"
 import Men from "../components/Men"
 import Women from "../components/Women"
+import About from "../components/About"
 import Cart from "../components/Cart"
 import Error from "../components/Error"
 import { Product } from "../components/Product"
@@ -28,6 +29,10 @@ export const appRouter = createBrowserRouter([
       {
         path: "/women",
         element: <Women />
+      },
+      {
+        path: "/about",
+        element: <About />
       }
       , {
         path: "/cart",
